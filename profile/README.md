@@ -5,7 +5,7 @@
 - 2-3 matched profiles in days, not months; you interview before anything is signed
 - Month to month with 30 days' notice on either side, 7-day free replacement, no search fee
 - Remote engineers in Eastern Europe and other regions, with working hours that overlap the US, UK and EU
-- 120,000+ hours delivered for clients in 7 countries
+- 120,000+ hours delivered for clients in 9 countries
 
 **Stacks:** Ruby on Rails, React, Next.js, JavaScript/TypeScript, Node.js, Angular, Vue.js, Elixir/Phoenix, Rust, Flutter, iOS/Swift, Java, Go, Python, AI/ML.
 
