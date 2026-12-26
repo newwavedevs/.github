@@ -20,6 +20,7 @@ In December 2026 we took 93 open source projects that web teams build on and cou
 ### Free to use
 
 - [Bus factor calculator](https://github.com/newwavedevs/bus-factor-check): see how much of your code only one person knows, plus the data on 93 projects
+- [Who Knows This](https://github.com/newwavedevs/who-knows-this): a GitHub Action that comments when a pull request touches code nobody else knows
 - [AI commits in open source](https://github.com/newwavedevs/ai-commits-in-open-source): the data by project and by month
 - [Figures on AI-written code](https://github.com/newwavedevs/ai-generated-code-security-statistics): 31 published numbers, each with its source, sample and limits
 - [AI code review checklist](https://github.com/newwavedevs/ai-code-review-checklist): what to check in a pull request that AI helped write
